@@ -1,0 +1,23 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# SQL parsing and validation
+sqlglot==30.40.0
+
+# Data validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# Frontend
+streamlit
+
+# Testing
+pytest
+httpx
